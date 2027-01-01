@@ -14,3 +14,28 @@
 .brand-symbol{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-radius .35s}
 .wordmark:hover .brand-symbol{transform:rotate(-9deg) scale(1.08);border-radius:12px}
 @media(hover:none),(prefers-reduced-motion:reduce){.hero:before{display:none}.reveal{opacity:1;transform:none;transition:none}.project-card{transform:none!important}.primary-button:after{display:none}}
+
+/* Readability pass: stronger contrast for secondary text */
+:root{--muted:#555d6b}
+.eyebrow,.section-heading,.timeline-date,.visual-tag,.visual-caption,.interest-strip>span,.skills-list>span,.footer>div>span,.footer>p,.location,.scroll-hint{color:#596170}
+.availability,.hero-subtitle,.about-copy p,.section-heading p,.timeline-item p,.projects-heading>p,.project-info>p,.email-small{color:#535b68}
+.timeline-item small{color:#254bd1}
+.project-type{color:#254bd1}
+.project-arrow{color:#535d70}
+.tags span{color:#424b5a;background:#eef0f5}
+.interest-strip b,.skills-list>b{color:#303641}
+.footer>div>a,.quiet-link{color:#424a58}
+.youtube-visual .visual-caption{color:#ededed}
+@media(max-width:700px){.hero-subtitle{color:#555d6b}}
+/* Distinctive previews for the two collaborative website projects */
+.scipk-visual{background:linear-gradient(135deg,#103f42,#16716a);color:#fff;padding:23px;display:flex;flex-direction:column;justify-content:space-between;min-height:215px}
+.site-monogram{font-size:24px;font-weight:800;letter-spacing:-.08em}.site-monogram span{font-size:12px;color:#a9e3cf;margin-left:5px}
+.site-label{font:8px var(--mono);letter-spacing:.14em;color:#d2e9e1}
+.site-slogan{font-size:clamp(17px,2vw,24px);line-height:1.08;letter-spacing:-.045em;font-weight:600}
+.site-visit{font:8px var(--mono);letter-spacing:.1em;color:#fff;align-self:flex-end}
+.bees-visual{background:#f1c84b;color:#1e2926;padding:22px;display:flex;flex-direction:column;justify-content:space-between;min-height:215px}
+.bees-mark{font-size:22px;font-weight:800;letter-spacing:-.07em}.bees-mark span{font-weight:400}.bees-mark i{font-style:normal;font-size:16px;margin-left:5px}
+.bees-rule{width:100%;height:1px;background:#1e292644}
+.bees-headline{font-size:clamp(25px,3vw,36px);font-weight:700;line-height:.96;letter-spacing:-.07em}.bees-headline em{font-style:normal;color:#426b55}
+.bees-visual .site-label{color:#39443d}.bees-visual .site-visit{color:#202b25}
+@media(max-width:700px){.scipk-visual,.bees-visual{min-height:190px}}
