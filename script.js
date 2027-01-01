@@ -61,6 +61,7 @@
   /* 3. Scroll reveals */
   const revealEls = document.querySelectorAll('.reveal-on-scroll');
   if (!motionPaused && 'IntersectionObserver' in window) {
+    root.classList.add('js-ready');
     const revObs = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {

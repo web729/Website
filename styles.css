@@ -1446,13 +1446,17 @@ a:hover .arrow-up, button:hover .arrow-up {
   margin: 0 0 16px;
 }
 
-/* Scroll Reveals */
+/* Scroll Reveals (progressive enhancement: visible by default if JS is missing) */
 .reveal-on-scroll {
-  opacity: 0;
-  transform: translateY(22px);
+  opacity: 1;
+  transform: none;
   transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.reveal-on-scroll.is-revealed {
+html.js-ready .reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(22px);
+}
+html.js-ready .reveal-on-scroll.is-revealed {
   opacity: 1;
   transform: translateY(0);
 }
